@@ -53,7 +53,16 @@ Desarrollador de software independiente con experiencia práctica en la creació
 
 ###### 03 / PROYECTOS DESTACADOS
 
-<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-es-dark.svg"><img src="assets/cards/project-arkon-es-light.svg" alt="Arkon (código abierto) — Agente de programación y editor de código basado en VS Code: Claude planifica, Codex y Grok implementan, y cada cambio se revisa antes de llegar a GitHub. JavaScript, Node.js, VS Code, Electron." width="100%"></picture></a>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-es-dark.svg"><img src="assets/cards/project-arkon-es-light.svg" alt="Arkon (código abierto) — Agente de programación y editor de código basado en VS Code: Claude planifica, Codex y Grok implementan, y cada cambio se revisa antes de llegar a GitHub. JavaScript, Node.js, VS Code, Electron." width="100%"></picture><br><sub>Pulsa para ver los 2 repositorios: editor y extensión</sub></summary>
+
+<br>
+
+<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-editor-es-dark.svg"><img src="assets/cards/project-arkon-editor-es-light.svg" alt="Arkon Editor (código abierto) — Editor de código independiente estilo Zed basado en VS Code." width="100%"></picture></a>
+
+<a href="https://github.com/A-L-Z/arkon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-extension-es-dark.svg"><img src="assets/cards/project-arkon-extension-es-light.svg" alt="Arkon para VS Code (código abierto) — Extensión para VS Code, Cursor y VSCodium." width="100%"></picture></a>
+
+</details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-credi-mujer-es-dark.svg"><img src="assets/cards/project-credi-mujer-es-light.svg" alt="Credi Mujer (privado) — Plataforma de gestión financiera. Administración de microcréditos, procesamiento de pagos y gestión operativa. React, Node.js, PostgreSQL." width="100%"></picture>
 
@@ -138,7 +147,16 @@ Independent software developer with hands-on experience building financial platf
 
 ###### 03 / SELECTED PROJECTS
 
-<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-en-dark.svg"><img src="assets/cards/project-arkon-en-light.svg" alt="Arkon (open source) — AI coding agent and code editor based on VS Code: Claude plans, Codex and Grok implement, and every change is reviewed before it reaches GitHub. JavaScript, Node.js, VS Code, Electron." width="100%"></picture></a>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-en-dark.svg"><img src="assets/cards/project-arkon-en-light.svg" alt="Arkon (open source) — AI coding agent and code editor based on VS Code: Claude plans, Codex and Grok implement, and every change is reviewed before it reaches GitHub. JavaScript, Node.js, VS Code, Electron." width="100%"></picture><br><sub>Click to see both repositories: editor and extension</sub></summary>
+
+<br>
+
+<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-editor-en-dark.svg"><img src="assets/cards/project-arkon-editor-en-light.svg" alt="Arkon Editor (open source) — Standalone Zed-style code editor built on VS Code." width="100%"></picture></a>
+
+<a href="https://github.com/A-L-Z/arkon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-extension-en-dark.svg"><img src="assets/cards/project-arkon-extension-en-light.svg" alt="Arkon for VS Code (open source) — Extension for VS Code, Cursor and VSCodium." width="100%"></picture></a>
+
+</details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-credi-mujer-en-dark.svg"><img src="assets/cards/project-credi-mujer-en-light.svg" alt="Credi Mujer (private) — Financial management platform. Microcredit administration, payment processing and operational management. React, Node.js, PostgreSQL." width="100%"></picture>
 

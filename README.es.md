@@ -49,7 +49,16 @@ Desarrollador de software independiente con experiencia práctica en la creació
 
 ###### 03 / PROYECTOS DESTACADOS
 
-<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-es-dark.svg"><img src="assets/cards/project-arkon-es-light.svg" alt="Arkon (código abierto) — Agente de programación y editor de código basado en VS Code: Claude planifica, Codex y Grok implementan, y cada cambio se revisa antes de llegar a GitHub. JavaScript, Node.js, VS Code, Electron." width="100%"></picture></a>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-es-dark.svg"><img src="assets/cards/project-arkon-es-light.svg" alt="Arkon (código abierto) — Agente de programación y editor de código basado en VS Code: Claude planifica, Codex y Grok implementan, y cada cambio se revisa antes de llegar a GitHub. JavaScript, Node.js, VS Code, Electron." width="100%"></picture><br><sub>Pulsa para ver los 2 repositorios: editor y extensión</sub></summary>
+
+<br>
+
+<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-editor-es-dark.svg"><img src="assets/cards/project-arkon-editor-es-light.svg" alt="Arkon Editor (código abierto) — Editor de código independiente estilo Zed basado en VS Code." width="100%"></picture></a>
+
+<a href="https://github.com/A-L-Z/arkon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-extension-es-dark.svg"><img src="assets/cards/project-arkon-extension-es-light.svg" alt="Arkon para VS Code (código abierto) — Extensión para VS Code, Cursor y VSCodium." width="100%"></picture></a>
+
+</details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-credi-mujer-es-dark.svg"><img src="assets/cards/project-credi-mujer-es-light.svg" alt="Credi Mujer (privado) — Plataforma de gestión financiera. Administración de microcréditos, procesamiento de pagos y gestión operativa. React, Node.js, PostgreSQL." width="100%"></picture>
 
