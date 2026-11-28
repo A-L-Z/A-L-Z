@@ -32,7 +32,11 @@ COPY = {
         "categories": {"frontend": "Frontend", "backend": "Backend", "databases": "Databases", "infrastructure": "Infrastructure"},
         "rest": "REST APIs",
         "private": "Private",
+        "public": "Open source",
         "projects": [
+            ("arkon", "code-xml", "Arkon", "AI coding agent and code editor",
+             "Code editor based on VS Code with a built-in agent: Claude plans, Codex and Grok implement, and every change is reviewed before it reaches GitHub. Local voice dictation.",
+             [("javascript", "JavaScript"), ("nodedotjs", "Node.js"), (None, "VS Code"), (None, "Electron")], True),
             ("credi-mujer", "wallet", "Credi Mujer", "Financial management platform",
              "Microcredit administration, payment processing and operational management.",
              [("react", "React"), ("nodedotjs", "Node.js"), ("postgresql", "PostgreSQL")]),
@@ -66,7 +70,11 @@ COPY = {
         "categories": {"frontend": "Frontend", "backend": "Backend", "databases": "Bases de datos", "infrastructure": "Infraestructura"},
         "rest": "APIs REST",
         "private": "Privado",
+        "public": "Código abierto",
         "projects": [
+            ("arkon", "code-xml", "Arkon", "Agente de programación y editor de código",
+             "Editor de código basado en VS Code con un agente integrado: Claude planifica, Codex y Grok implementan, y cada cambio se revisa antes de llegar a GitHub. Dictado por voz local.",
+             [("javascript", "JavaScript"), ("nodedotjs", "Node.js"), (None, "VS Code"), (None, "Electron")], True),
             ("credi-mujer", "wallet", "Credi Mujer", "Plataforma de gestión financiera",
              "Administración de microcréditos, procesamiento de pagos y gestión operativa.",
              [("react", "React"), ("nodedotjs", "Node.js"), ("postgresql", "PostgreSQL")]),
@@ -212,7 +220,8 @@ def expertise(lang, theme):
 # ---------------------------------------------------------------- project cards
 def project(lang, theme, data):
     c, t = COPY[lang], THEMES[theme]
-    _, ic, name, subtitle, description, tags = data
+    _, ic, name, subtitle, description, tags = data[:6]
+    is_public = len(data) > 6 and data[6]
     w, pad = WIDTH, 32
     lines = wrap(description, 16, 400, w - pad * 2)
     desc_y = 124
@@ -223,7 +232,7 @@ def project(lang, theme, data):
     body.append(tile(pad, pad, 52, t, ic, 24))
     body.append(text(pad + 72, pad + 22, name, 23, t["text"], 700, spacing=-0.4))
     body.append(text(pad + 72, pad + 47, subtitle, 15.5, t["muted"], 500))
-    badge, bw = pill(0, 0, c["private"], t, 12.5, 500, "lock", 28)
+    badge, bw = pill(0, 0, c["public"] if is_public else c["private"], t, 12.5, 500, "code" if is_public else "lock", 28)
     body.append(f'<g transform="translate({w - pad - bw:g} {pad + 4})">{badge}</g>')
     for i, line in enumerate(lines):
         body.append(text(pad, desc_y + i * 24, line, 16, t["text"], 400))
@@ -240,7 +249,8 @@ def project(lang, theme, data):
         body.append(text(tx, tags_y + 19.5, label, size, t["muted"], 500))
         x += tag_w + 8
     tech = ", ".join(label for _, label in tags)
-    return svg(w, h, "".join(body), f"{name} — {subtitle}", f"{c['private']}. {description} {tech}.")
+    status = c["public"] if is_public else c["private"]
+    return svg(w, h, "".join(body), f"{name} — {subtitle}", f"{status}. {description} {tech}.")
 
 
 def explore(lang, theme):

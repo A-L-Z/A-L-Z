@@ -49,6 +49,8 @@ Desarrollador de software independiente con experiencia práctica en la creació
 
 ###### 03 / PROYECTOS DESTACADOS
 
+<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-arkon-es-dark.svg"><img src="assets/cards/project-arkon-es-light.svg" alt="Arkon (código abierto) — Agente de programación y editor de código basado en VS Code: Claude planifica, Codex y Grok implementan, y cada cambio se revisa antes de llegar a GitHub. JavaScript, Node.js, VS Code, Electron." width="100%"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-credi-mujer-es-dark.svg"><img src="assets/cards/project-credi-mujer-es-light.svg" alt="Credi Mujer (privado) — Plataforma de gestión financiera. Administración de microcréditos, procesamiento de pagos y gestión operativa. React, Node.js, PostgreSQL." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-bolt-system-es-dark.svg"><img src="assets/cards/project-bolt-system-es-light.svg" alt="Bolt System (privado) — Plataforma de gestión para ISP. Infraestructura de red, administración de servicios y automatización empresarial. MikroTik, Redes, Automatización." width="100%"></picture>
