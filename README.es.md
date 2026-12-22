@@ -69,9 +69,11 @@ Desarrollador de software independiente con experiencia práctica en la creació
 <!-- PROJECTS:START -->
 ###### REPOSITORIOS PÚBLICOS
 
-<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/repos/arkon-editor-es-dark.svg"><img src="assets/cards/repos/arkon-editor-es-light.svg" alt="arkon-editor: Editor de código basado en VS Code con Arkon integrado, estilo Zed" width="100%"></picture></a>
-
 <a href="https://github.com/A-L-Z/arkon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/repos/arkon-es-dark.svg"><img src="assets/cards/repos/arkon-es-light.svg" alt="arkon: Agente de programación para VS Code: Claude planifica, Codex y Grok implementan" width="100%"></picture></a>
+
+<a href="https://github.com/A-L-Z/portafolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/repos/portafolio-es-dark.svg"><img src="assets/cards/repos/portafolio-es-light.svg" alt="portafolio: Sin descripción." width="100%"></picture></a>
+
+<a href="https://github.com/A-L-Z/arkon-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/repos/arkon-editor-es-dark.svg"><img src="assets/cards/repos/arkon-editor-es-light.svg" alt="arkon-editor: Editor de código basado en VS Code con Arkon integrado, estilo Zed" width="100%"></picture></a>
 <!-- PROJECTS:END -->
 
 <a href="https://github.com/A-L-Z?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/explore-es-dark.svg"><img src="assets/buttons/explore-es-light.svg" alt="Explorar todos los repositorios ↗" width="100%"></picture></a>
