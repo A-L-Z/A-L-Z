@@ -58,7 +58,7 @@ COPY = {
         "cta_title": "Let’s build something great.",
         "cta_text": "Open to new professional opportunities and software development collaborations.",
         "cta_items": ["Full-time employment", "Remote work", "On-site work", "Professional collaborations", "Freelance development"],
-        "cta_button": "View GitHub profile",
+        "cta_button": "Contact me on LinkedIn",
     },
     "es": {
         "available": "DISPONIBLE PARA TRABAJAR",
@@ -102,7 +102,7 @@ COPY = {
         "cta_title": "Construyamos algo grandioso.",
         "cta_text": "Abierto a nuevas oportunidades profesionales y colaboraciones en desarrollo de software.",
         "cta_items": ["Empleo de tiempo completo", "Trabajo remoto", "Trabajo presencial", "Colaboraciones profesionales", "Desarrollo freelance"],
-        "cta_button": "Ver perfil de GitHub",
+        "cta_button": "Contáctame en LinkedIn",
     },
 }
 
@@ -325,7 +325,7 @@ def availability(lang, theme):
     bw = 16 + 18 + 10 + bt + 6 + 14 + 16
     fill, ink = (t["text"], t["page"])
     body.append(rect(pad, button_y, bw, 44, fill, None, 10))
-    body.append(brand("github", pad + 16, button_y + 13, 18, ink))
+    body.append(icon("linkedin", pad + 16, button_y + 13, 18, ink))
     body.append(text(pad + 44, button_y + 27, c["cta_button"], 14, ink, 600))
     body.append(icon("arrow-up-right", pad + 44 + bt + 6, button_y + 15, 14, ink, 2.4))
     return svg(w, h, "".join(body), c["cta_title"], f"{c['cta_text']} {', '.join(c['cta_items'])}.")

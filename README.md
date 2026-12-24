@@ -96,7 +96,7 @@ Desarrollador de software independiente con experiencia práctica en la creació
 
 <br>
 
-<a href="https://github.com/A-L-Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/availability-es-dark.svg"><img src="assets/cards/availability-es-light.svg" alt="Construyamos algo grandioso. Disponible para empleo de tiempo completo, trabajo remoto, trabajo presencial, colaboraciones profesionales y desarrollo freelance. Ver perfil de GitHub." width="100%"></picture></a>
+<a href="https://www.linkedin.com/in/alejandro-lopez-zacarias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/availability-es-dark.svg"><img src="assets/cards/availability-es-light.svg" alt="Construyamos algo grandioso. Disponible para empleo de tiempo completo, trabajo remoto, trabajo presencial, colaboraciones profesionales y desarrollo freelance. Contáctame en LinkedIn." width="100%"></picture></a>
 
 <br>
 
@@ -197,7 +197,7 @@ Independent software developer with hands-on experience building financial platf
 
 <br>
 
-<a href="https://github.com/A-L-Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/availability-en-dark.svg"><img src="assets/cards/availability-en-light.svg" alt="Let's build something great. Open to full-time employment, remote work, on-site work, professional collaborations and freelance development. View GitHub profile." width="100%"></picture></a>
+<a href="https://www.linkedin.com/in/alejandro-lopez-zacarias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/availability-en-dark.svg"><img src="assets/cards/availability-en-light.svg" alt="Let's build something great. Open to full-time employment, remote work, on-site work, professional collaborations and freelance development. Contact me on LinkedIn." width="100%"></picture></a>
 
 <br>
 
